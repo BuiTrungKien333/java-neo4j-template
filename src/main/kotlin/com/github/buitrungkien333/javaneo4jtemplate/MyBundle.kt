@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.buitrungkien333.javaneo4jtemplate
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
